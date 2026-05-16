@@ -1,0 +1,13 @@
+# Core libraries
+feedparser==6.0.10
+pandas==2.2.2
+
+# Date & time handling
+python-dateutil==2.9.0.post0
+pytz==2024.1
+
+# Networking
+requests==2.31.0
+
+# Optional: useful for debugging/logging
+beautifulsoup4==4.12.3
